@@ -8,7 +8,7 @@
     "test": "ng test --no-watch",
     "test:ci": "ng test --no-watch --coverage --reporters=default --reporters=junit",
     "lint": "ng lint",
-    "publish-all": "tm-publish-all-libraries",
+    "release-planmonitor-wonen": "tm-publish-library --library=planmonitor-wonen",
     "extract-locale": "tm-extract-i18n --project=planmonitor-wonen",
     "upgrade-tailormap": "f() { npm install -D -E @tailormap-viewer/setup@${1:-latest} && tm-upgrade && npm install; }; f"
   },
