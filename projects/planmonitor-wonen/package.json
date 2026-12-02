@@ -9,16 +9,6 @@
   "ng-add": {
     "save": "dependencies"
   },
-  "scripts": {
-    "build": "tsc -p tsconfig.schematics.json"
-  },
-  "peerDependencies": {
-    "@tailormap-viewer/shared": "12.9.4",
-    "@tailormap-viewer/map": "12.9.4",
-    "@tailormap-viewer/api": "12.9.4",
-    "@tailormap-viewer/core": "12.9.4",
-    "@tailormap-admin/admin-core": "12.9.4"
-  },
   "dependencies": {
     "tslib": "^2.8.1",
     "exceljs": "^4.4.0"

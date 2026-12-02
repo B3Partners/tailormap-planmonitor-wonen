@@ -11,6 +11,19 @@ differences with the basisset 2.0, and how gemeente software delivers plans thro
 [README](https://github.com/B3Partners/planmonitor-wonen-api/blob/main/README.md) of the API describes how to open the
 OpenAPI documentation with Swagger UI on a running server.
 
+## Upgrading Tailormap
+
+The Tailormap packages, the dependencies they need and the tsconfig, ESLint and Vitest config come from the
+`@tailormap-viewer/setup` package. To upgrade to a new Tailormap release, run:
+
+```shell
+npm run upgrade-tailormap                    # latest release
+npm run upgrade-tailormap -- 12.11.0-rc.1    # a specific version
+```
+
+Don't change the versions of the dependencies it manages (listed in `tm-project.json`) by hand, the next upgrade
+undoes it.
+
 ## Security
 
 See the [security policy](https://github.com/B3Partners/planmonitor-wonen-api/blob/main/SECURITY.md) of

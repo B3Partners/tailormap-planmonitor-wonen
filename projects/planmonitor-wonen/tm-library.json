@@ -1,0 +1,4 @@
+{
+  "$schema": "../../node_modules/@tailormap-viewer/core/schematics/tm-library.schema.json",
+  "provider": "planmonitorWonenProvider"
+}
