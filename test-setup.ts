@@ -1,4 +1,4 @@
-// Polyfills first: they load zone.js, which the shared setup needs for zone.js/testing.
+// App polyfills first, then the shared setup (zone.js comes from the "polyfills" option in angular.json).
 import './projects/app/src/polyfills';
 import '@tailormap-viewer/setup/test-setup.mjs';
 import { vi } from 'vitest';
