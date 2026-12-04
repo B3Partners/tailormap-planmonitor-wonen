@@ -10,7 +10,7 @@
     "lint": "ng lint",
     "release-planmonitor-wonen": "tm-publish-library --library=planmonitor-wonen",
     "extract-locale": "tm-extract-i18n --project=planmonitor-wonen",
-    "upgrade-tailormap": "f() { npm install -D -E @tailormap-viewer/setup@${1:-latest} && tm-upgrade && npm install; }; f"
+    "upgrade-tailormap": "f() { npm install -D -E @tailormap-viewer/setup@${1:-latest} && tm-upgrade && npm update; }; f"
   },
   "private": true,
   "dependencies": {
