@@ -6,7 +6,7 @@
     ]
   ],
   "setup": {
-    "version": "12.10.1",
+    "version": "12.11.0-rc.3",
     "managed": {
       "dependencies": [
         "@angular/cdk",
